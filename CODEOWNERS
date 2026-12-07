@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @apex5game
+/src/backend/database.py      @apex5game
+/src/backend/routers/auth.py  @apex5game
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @apex5game
